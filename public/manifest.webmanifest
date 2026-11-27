@@ -1,0 +1,13 @@
+{
+  "name": "Dogwhistle",
+  "short_name": "Dogwhistle",
+  "description": "Analyze political language for coded meaning, context, and affected groups.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#173d36",
+  "lang": "en",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
